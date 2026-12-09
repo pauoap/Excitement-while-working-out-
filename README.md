@@ -9,4 +9,4 @@ R Simulation Script
 Behavioral_models/Rescorla_Wagner.R at main · dsbytavera/Behavioral_models
 
 If you have any questions reach me @ pbaltazar@uco.edu 
-https://creativecommons.org/licenses/by/4.0/
+
